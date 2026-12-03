@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <main style={{ maxWidth: 640, margin: "0 auto", padding: "64px 24px", fontFamily: "system-ui, sans-serif", lineHeight: 1.5 }}>
       <p style={{ color: "#64748b", margin: 0 }}>Dynamic page · rendered on every request</p>
-      <h1 style={{ fontSize: 40, margin: "8px 0 32px" }}>Hi, I’m {MY_NAME} 👋</h1>
+      <h1 style={{ fontSize: 40, margin: "8px 0 32px" }}>Hello from {MY_NAME} — deployed on push 🚀</h1>
 
       {/* Everything inside Suspense is built fresh for each request */}
       <Suspense fallback={<p>Loading…</p>}>
